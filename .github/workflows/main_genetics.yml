@@ -32,7 +32,7 @@ jobs:
       # --- END: 添加这个缓存步骤 ---
       # ---------------- install uv ------------------- #
       - name: Setup uv
-        uses: astral-sh/setup-uv@v3
+        uses: astral-sh/setup-uv@caf0cab7a618c569241d31dcd442f54681755d39 # v3
         with:
           version: '0.5.4'
 
